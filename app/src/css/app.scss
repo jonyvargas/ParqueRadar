@@ -1,0 +1,16 @@
+// app global css in SCSS form
+
+// Estilo zebrado para todas as tabelas do sistema - branco e azul clarinho
+.q-table {
+  .q-table__tbody tr:nth-child(even) {
+    background-color: #e3f2fd; /* Azul clarinho */
+  }
+
+  .q-table__tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* Branco */
+  }
+
+  .q-table__tbody tr:hover {
+    background-color: #bbdefb !important; /* Azul um pouco mais escuro no hover */
+  }
+}
