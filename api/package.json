@@ -3,7 +3,9 @@
     "private": true,
     "type": "module",
     "scripts": {
-        "build": "vite build",
+        "prebuild": "echo 'Iniciando build do Quasar...'",
+        "build": "node ./build-quasar.js",
+        "build:laravel": "vite build",
         "dev": "vite"
     },
     "devDependencies": {
